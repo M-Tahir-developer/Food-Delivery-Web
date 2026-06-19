@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# environment
+.env
+
+# frontend build
+dist/
+build/
+
+# logs
+npm-debug.log*
+
+# uploads
+backend/uploads/
